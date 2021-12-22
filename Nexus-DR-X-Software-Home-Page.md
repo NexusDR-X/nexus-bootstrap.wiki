@@ -92,19 +92,19 @@ You'll need another computer for this step (Windows or Mac or Linux). That compu
 
 	- Eventually, you'll see the Raspberry Pi desktop and you'll see this "Piwiz" window. This is the Raspi OS first-run startup wizard.
 	
-		![Piwiz start](img/piwiz01.png)
+		![Piwiz start](images/piwiz01.png)
 		
 	- Click __Next__, then set location your information. For example:
 	
-		![Set location](img/piwiz02.png)
+		![Set location](images/piwiz02.png)
 		
 	- Click __Next__, then set your password:
 	
-		![Set password](img/piwiz03.png)
+		![Set password](images/piwiz03.png)
 		
 	- Click __Next__. If the taskbar on the desktop is partially hidden, check the box: 
 	
-		![Adjust screen](img/piwiz04.png)
+		![Adjust screen](images/piwiz04.png)
 		
 	- Click __Next__. After a few moments, you'll see a list of WiFi networks your Pi found. Select and configure the WiFi password as desired. Click __Skip__ if you are using the wired ethernet port.
 	
@@ -114,19 +114,19 @@ You'll need another computer for this step (Windows or Mac or Linux). That compu
 		
 	- Click __Next__ to see the __Update Software__ prompt:
 	
-		![Software Update Prompt](img/piwiz06.png)
+		![Software Update Prompt](images/piwiz06.png)
 
 	- Click __Next__ to update the software. This will take several minutes.
 	
-		![Software Update in progress](img/piwiz07.png)
+		![Software Update in progress](images/piwiz07.png)
 	
 		Eventually you'll see:
 		
-		![Software Update complete](img/piwiz08.png)
+		![Software Update complete](images/piwiz08.png)
 		
 	- Click __OK__, then you'll see the __Setup Complete__ window:
 	
-		![Piwiz setup complete](img/piwiz09.png)
+		![Piwiz setup complete](images/piwiz09.png)
 		
 	- Click __Restart__. Your Pi will reboot.
 	
@@ -138,13 +138,13 @@ This part of the installation will overlay the files needed to transform the Ras
 
 	- Click the __Terminal__ icon in the top left corner of the taskbar.	
 	
-		![Open terminal](img/terminal01.png)
+		![Open terminal](images/terminal01.png)
 		
 1.	OPTIONAL: Adjust terminal font size
 
 	- The default terminal font is quite small. If you are having trouble seeing the text, click __Edit > Preferences__:
 
-		![Terminal Preferences](img/terminal02.png)
+		![Terminal Preferences](images/terminal02.png)
 
 		Then:
 		- Select the __Style__ tab.
@@ -160,7 +160,7 @@ This part of the installation will overlay the files needed to transform the Ras
 		
 		It should look like this:
 		
-		![Terminal bootstrap command](img/terminal03.png)
+		![Terminal bootstrap command](images/terminal03.png)
 		
 	- Press the __Enter__ key.
 	
@@ -172,7 +172,7 @@ This part of the installation will overlay the files needed to transform the Ras
 
 	- The second bootstrap script will automatically run once the Pi has booted. You'll see this window:
 	
-		![Bootstrap part 2](img/bootstrap01.png)
+		![Bootstrap part 2](images/bootstrap01.png)
 	
 	- Enter your __callsign__ and __name__, then click __OK__.
 	
@@ -182,7 +182,7 @@ This part of the installation will overlay the files needed to transform the Ras
 		
 	- After a few minutes, you'll see:
 	
-		![Bootstrap complete](img/bootstrap02.png)
+		![Bootstrap complete](images/bootstrap02.png)
 		
 1. Customize Raspberry Pi Menus
 
@@ -192,33 +192,33 @@ This part of the installation will overlay the files needed to transform the Ras
 	
 	- You'll see this window:
 	
-		![Menu 1](img/menu01.png)
+		![Menu 1](images/menu01.png)
 	
 	 	***CAUTION!*** The __Main Menu Editor__ has an irritating quirk. If you click __Cancel__, all the menu settings go back to default values! So ***DO NOT EVER click*** **Cancel even if you've made no changes to the menus!**
 	
 	- In the middle column, you can uncheck menus you don't want displayed. For example:
 	
-		![Menu 2](img/menu02.png)
+		![Menu 2](images/menu02.png)
 		
 	- You can move the __Hamradio__ menu item to the top of the list by selecting it and clicking __Move Up__ until it's at the top:
 	
-		![Menu 3](img/menu03.png)
+		![Menu 3](images/menu03.png)
 		
 	- You can select what's inside of each submenu. For example, click __Hamradio__ in the left column:
 	
-		![Menu 4](img/menu04.png)
+		![Menu 4](images/menu04.png)
 		
 	- Now in the middle column you can show or hide what's shown on the __Hamradio__ menu.
 	
 		You can insert separators (click __New Separator__) to partition parts of the menu and use the __Move Up__ and __Move Down__ buttons to move items around. For example:
 		
-		![Menu 5](img/menu05.png)
+		![Menu 5](images/menu05.png)
 
 	- When you're done, click __OK__ (***NEVER*** __click CANCEL!__)	
 	
 	- The new menu layout takes effect immediately:
 	
-		![Menu 6](img/menu06.png)
+		![Menu 6](images/menu06.png)
 		
 	- Remember that you can edit your menu layout anytime at __Raspberry > Preferences > Main Menu Editor__.
 	
@@ -332,7 +332,7 @@ To disable this logging:
 
 - In Flrig click __Config > Setup > Trace__ and make sure all items are __unchecked__ as shown here:
 
-	![Disable trace logging in Flrig](img/flrig_trace.png)
+	![Disable trace logging in Flrig](images/flrig_trace.png)
 
 - Close the window (click __x__ in upper right corner), then close Flrig *gracefully*: __File > Exit__ and then re-open Flrig.
 
