@@ -1,8 +1,6 @@
-# Nexus DR-X Raspberry Pi Software
+# About
 
 Version 20211219.0
-
-## About
 
 Welcome to the Nexus DR-X Software Wiki. This site consists of various repositories containing software specifically for the Nexus DR-X Raspberry Pi hat. The Nexus DR-X is designed to interface a Raspberry Pi to 1 or 2 amateur radios. Budd Churchward, WB7FHC, designed and built the Nexus DR-X. Visit the [official Nexus DR-X website](http://wb7fhc.com/index.html) for more information about the Nexus DR-X board. 
 
@@ -12,7 +10,7 @@ NOTE: New Version as of December 19, 2021. The [README for the previous version 
 
 Author: Steve Magnuson, AG7GN
 
-## Prerequisites
+# Prerequisites
 
 - Raspberry Pi 3B, 3B+ or 4B.  A 4B with any amount of RAM is fine.
 - Budd Churchward's ([WB7FHC](http://wb7fhc.com/index.html)) excellent [Nexus DR-X kit](http://wb7fhc.com/intro.html) board. 
@@ -20,13 +18,13 @@ Author: Steve Magnuson, AG7GN
 - 16GB (minimum) MicroSD card ([a 32GB card is optimal; larger cards are OK](https://www.tomshardware.com/best-picks/raspberry-pi-microsd-cards)). I've found that the [SanDisk 32GB Extreme PLUS microSDHC](https://www.officedepot.com/a/products/225929/SanDisk-Extreme-PLUS-microSDHC-Memory-Card/) is very fast and reliable. Samsung and SanDisk are among the most reliable cards. 
 - OPTIONAL: Speakers attached to Pi's built-in audio jack or an HDMI monitor with speakers if you want to monitor the radio's TX and/or RX or use Fldigi's audio alerts feature
 
-## Changes since the previous version
+# Changes since the previous version
 
 - The installation process has changed with this release. There is no longer a unique image for the Nexus DR-X. Instead, you'll install the official RaspiOS image and download and run a script that will add the additional packages, scripts and other files that enable the Fe-Pi sound card and the Nexus DR-X hat to work.
 - A special package repository for the Nexus DR-X is enabled for many common ham radio applications built for the Nexus DR-X. 
 - The Bullseye OS release contains significant changes over the previous Buster release. If you are using a version of the Nexus DR-X prior to 20201212 (click __Raspberry > Hamradio > Nexus Release Info__ to see your version), upgrading is recommended. Scripts and other files  for versions older than this new Bullseye release will not be updated.
 
-## Features
+# Features
 
 - Uses the latest stable Debian 11 "Bullseye" Raspberry Pi OS (32 or 64-bit)
 - Fldigi, Flmsg, Flamp, Flarq will be installed and minimally configured to use [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) and 1 or 2 radios.  
@@ -43,7 +41,7 @@ Author: Steve Magnuson, AG7GN
 - Includes a GUI called the "Nexus Updater" (or just "Updater") at __Raspberry > Hamradio > Nexus Updater__ to make it easier to install and update various ham applications.
 - Supports bootup user scripting based on the lever positions of the piano switch on the [Nexus DR-X](http://wb7fhc.com/intro.html) board.  A sample user script is in `/home/pi/pianoX.sh.example`.  Here's more information about [how it works](https://github.com/AG7GN/hampi-utilities/blob/master/README.md#check-piano-script).
 
-## A Special Note for Users of Previous Nexus Images
+# A Special Note for Users of Previous Nexus Images
 
 __Please update your Fldigi *and* pat apps to the latest versions using the Updater and make sure they work correctly before doing the home folder backup as described here.__
 
@@ -56,13 +54,13 @@ It is especially important the you update __pat__ on your current version, and m
 
 This is because as of __pat__ version 0.12, the locations of the configuration, mailbox and log folders have changed. Running __pat__ right after upgrading it will move your existing __pat__ files to the new locations. Then, when you restore on the Bullseye image, your files should be in the correct locations.
 
-## Installation
+# Installation
 
 Transforming the standard Raspi OS image into the Nexus DR-X is a 3 part process. The majority of it is automatic. Before we get started, you need to decide whether you want to install the 32-bit or the 64-bit Raspi OS version. __I recommend the 32-bit version.__ It is the default version on the Raspberry Pi website and is appropriate for the most Nexus DR-X users. There's a discussion about this on the [Raspberry Pi News page](https://www.raspberrypi.com/news/raspberry-pi-os-debian-bullseye/). As of this writing, there is no compelling reason to choose the 64-bit version and in fact some 32-bit only apps have not been ported to the 64-bit version.
 
 The remainder of this procedure assumes that you have assembled the [Nexus DR-X](http://wb7fhc.com/intro.html) board per the instructions and installed it and the Fe-Pi audio board onto your Pi. Don't forget to run the TRS jumpers from the Nexus DR-X board to the Fe-Pi audio board.
 
-### Part 1: Download and Burn the RaspiOS Desktop Image to your microSD card
+## Part 1: Download and Burn the RaspiOS Desktop Image to your microSD card
 
 You'll need another computer for this step (Windows or Mac or Linux). That computer will need to have a USB connected or built-in card reader into which you'll insert your microSD card. You'll use that computer to 'burn' the RaspiOS image to the microSD card. 
 	
