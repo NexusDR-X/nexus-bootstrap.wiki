@@ -86,7 +86,7 @@ You'll need another computer for this step (Windows or Mac or Linux). That compu
 
 	- The first time you boot, the image will automatically expand to the size of your microSD card after which your Pi will restart again. 
 		
-### Part 2: Raspi OS Desktop Setup
+## Part 2: Raspi OS Desktop Setup
 
 1. Bootup and Pi Wizard Setup 
 
@@ -130,7 +130,7 @@ You'll need another computer for this step (Windows or Mac or Linux). That compu
 		
 	- Click __Restart__. Your Pi will reboot.
 	
-### Part 3: Nexus DR-X Setup
+## Part 3: Nexus DR-X Setup
 
 This part of the installation will overlay the files needed to transform the Raspi OS into a functioning Nexus DR-X system.
 
@@ -223,27 +223,27 @@ This part of the installation will overlay the files needed to transform the Ras
 	- Remember that you can edit your menu layout anytime at __Raspberry > Preferences > Main Menu Editor__.
 	
 
-## Testing
+# Testing
 
 1. Connect your radio(s) to the left and/or right Mini-DIN-6 or RJ45 jack as desired. 
 1. If you are using the Mini-DIN-6 jacks, adjust the 12/96 jumper(s) just behind the Mini-DIN-6 connectors to tell the Nexus DR-X that you want to use the 1200 or 9600 audio tap. You must also set your radio to use that same audio tap. If your radio doesn't ahve the 9600 audio tap feature, use the __12__ jumper setting on the Nexus DR-X board.
 1. Power on your radio(s).
 1. Run Fldigi (left or right radio) from __Raspberry > Hamradio__ menu and test.
 
-## Operation
+# Operation
 
-### VNC (Remote Operation)
+## VNC (Remote Operation)
 
 - By default, the [VNC server](https://github.com/AG7GN/images/blob/master/README-Using_VNC_to_Operate_Remotely.md) is enabled on the Pi.  If you connect your Pi to your home WiFi or plug your Pi into an ethernet port on your home network and [install the VNC Viewer application](https://www.realvnc.com/en/connect/download/viewer/) on another PC or Mac or Chromebook also on your home network, you can connect to and control your new Pi using VNC Viewer from that PC or Mac or Chromebook.  
 - Once the Pi has fully booted up, open VNC Viewer on your other computer and enter `nexus.local` into the address bar at the top of the VNC Viewer window, then press __Enter__.  Follow the instructions and login with Username __pi__ and the default password __changeme__.  
 
-### Hostname
+## Hostname
 
 - Your Pi has a hostname of `nexusdr-x`. If you want to change it (recommended), run __Raspberry > Preferences > Raspberry Pi Configuration__. In the __System__ tab, enter the desired hostname. I recommend `nexus-callsign`, so for me it would be `nexus-ag7gn`. After you click __OK__, a reboot is required for the change to take effect.
 	
-## Nexus Software/Hardware Interface Information
+# Nexus Software/Hardware Interface Information
 
-### GPIO Pins
+## GPIO Pins
 
 The Nexus DR-X Pi image and the Nexus DR-X board use the following GPIO pins (BCM numbering):
 
@@ -282,9 +282,9 @@ You can test PTT operation using `raspi-gpio` in the Terminal. For example, here
 
 These commands can also be used in scripts and in certain ham radio applications that allow scripting to control PTT.
 
-## Fldigi Notes
+# Fldigi Notes
 
-### Customize the Fldigi Apps
+## Customize the Fldigi Apps
 
 As I mentioned earlier, for those of you who were running an earlier Nexus DR-X image, you can restore your backed-up home folder from the previous image and not have to set up Fldigi, etc. as described here.
 
@@ -294,11 +294,11 @@ As I mentioned earlier, for those of you who were running an earlier Nexus DR-X 
 
 1. See the [Nexus Audio](https://github.com/NexusDR-X/nexus-audio/blob/main/README.md) documentation about how Fldigi uses PulseAudio and the Fe-Pi, as well as information on how to set up audio alerts. Recent versions of Fldigi have changed the way aduio levels are depicted in the waterfall and signal displays sometimes making input audio appear too high when that may not be the case. 
 
-### FSQ on Fldigi
+## FSQ on Fldigi
 
 See [KC9AD's notes on using FSQ](http://doutre.org/fsqNotes.txt).
 
-## Direwolf Notes
+# Direwolf Notes
 
 If you want to use Direwolf as an AX25 TNC with or without the pat Winlink client, you can run __Raspberry > Hamradio > Direwolf TNC and pat GUI__. This application will allow you to configure Direwolf and pat using a GUI rather than editing text files. You can also monitor Direwolf and pat events. 
 
@@ -306,7 +306,7 @@ There's also a Direwolf APRS GUI at __Raspberry > Hamradio > Direwolf APRS GUI__
 
 Some hams will want to use Direwolf in a way that these GUIs won't accomodate. [Please read these notes](https://github.com/NexusDR-X/images/blob/master/README-direwolf.md) if this applies to you.
 
-## PulseAudio
+# PulseAudio
 
 The Nexus DR-X makes extensive use of PulseAudio for various applications. [See this README](https://github.com/NexusDR-X/nexus-audio/blob/main/README.md) for information about how it's set up in this image.
 
@@ -316,15 +316,15 @@ If you use an application that can use PulseAudio, start your application like t
 
 This will tell PulseAudio to use the Fe-Pi card for the sound for this application. The Fldigi suite of programs that you start via the Hamradio menu are already configured to do this.
 
-## Bugs
+# Bugs
 
 Probably.  WATCH THIS SPACE.  I will post bug information and workarounds here.
 
-## Annoyances
+# Annoyances
 
 Things that aren't really bugs, but irritating nevertheless will be documented here.
 
-### Disable Flrig trace logging
+## Disable Flrig trace logging
 
 By default, newer versions of Flrig log to a trace file very second. That's not very good if you are using a Pi with a microSD card. Whenever you set up a new rig in FLRig, you must do what is described here. 
 
@@ -337,7 +337,7 @@ To disable this logging:
 - Close the window (click __x__ in upper right corner), then close Flrig *gracefully*: __File > Exit__ and then re-open Flrig.
 
 
-## Related Information
+# Related Information
 
 [Nexus DR-X + PulseAudio: Adjusting Audio Levels](https://github.com/AG7GN/nexus-audio/blob/main/README.md)
 
