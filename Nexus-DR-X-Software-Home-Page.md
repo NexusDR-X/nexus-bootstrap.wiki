@@ -108,7 +108,7 @@ You'll need another computer for this step (Windows or Mac or Linux). That compu
 		
 	- Click __Next__. After a few moments, you'll see a list of WiFi networks your Pi found. Select and configure the WiFi password as desired. Click __Skip__ if you are using the wired ethernet port.
 	
-		![WiFi Setup](img/piwiz05.png)
+		![WiFi Setup](images/piwiz05.png)
 		
 	- At this point, your Pi should have Internet access.
 		
