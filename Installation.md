@@ -2,7 +2,7 @@ Transforming the standard Raspi OS image into the Nexus DR-X is a 3 part process
 
 The remainder of this procedure assumes that you have assembled the [Nexus DR-X](http://wb7fhc.com/intro.html) board per the instructions and installed it and the Fe-Pi audio board onto your Pi. Don't forget to run the TRS jumpers from the Nexus DR-X board to the Fe-Pi audio board.
 
-# Part 1: Download and Burn the RaspiOS Desktop Image to your microSD card
+# Part 1: Burn RaspiOS Desktop Image to microSD card
 
 You'll need another computer for this step (Windows or Mac or Linux). That computer will need to have a USB connected or built-in card reader into which you'll insert your microSD card. You'll use that computer to 'burn' the RaspiOS image to the microSD card. 
 	
