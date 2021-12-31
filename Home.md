@@ -8,4 +8,4 @@ This wiki describes the installation and configuration of Raspberry Pi Desktop O
 
 You can visit the different sections in this Wiki from the sidebar to the right.
 ***
-<p align="right">[[Installation >>|0.-Preparation]]</p>
+<p align="right">[[Preparation >>|0.-Preparation]]</p>
