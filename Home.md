@@ -4,5 +4,6 @@ The Nexus DR-X is "the Swiss Army Knife of Digital Radio Connections". The hardw
 
 This wiki describes the installation and configuration of Raspberry Pi Desktop OS. More to the point, it describes how to install the additional packages, scripts and configuration files needed to make the Nexus DR-X and associated Fe-Pi sound card (included in the Nexus DR-X kit) work on a Raspberry Pi.
 
-Make your selection from the sidebar to the right.
+You can visit the different sections in this Wiki from the sidebar to the right.
 
+[[Installation >>|1.-installation.md]]
